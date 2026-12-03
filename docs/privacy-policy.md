@@ -1,7 +1,3 @@
----
-layout: default
----
-
 # Mindfulness Trainings — Privacy Policy
 
 **Last updated: 3 December 2026**
