@@ -14,7 +14,7 @@ val signingProps = Properties().apply {
 
 android {
     namespace = "org.plumvillage.mt"
-    compileSdk = 35
+    compileSdk = 36
 
     signingConfigs {
         if (signingProps.isNotEmpty()) {
@@ -31,8 +31,8 @@ android {
     defaultConfig {
         applicationId = "org.plumvillage.mt"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 2
+        targetSdk = 36
+        versionCode = 3
         versionName = "1.0.1"
     }
 
