@@ -8,7 +8,7 @@ The aim is to help those of us who have to use devices like this in our daily li
 
 ## Building
 
-Requires JDK 17 (see `gradle.properties`) and an Android SDK with platform 35. Clone the repository, then:
+Requires JDK 17 (see `gradle.properties`) and an Android SDK with platform 36. Clone the repository, then:
 
 ```sh
 ./gradlew assembleDebug
