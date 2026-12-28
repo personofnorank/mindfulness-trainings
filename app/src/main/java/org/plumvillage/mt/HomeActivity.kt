@@ -102,19 +102,13 @@ class HomeActivity : ComponentActivity() {
             setPadding(pad, 0, pad, 0)
         }
 
-        // Wrapping each radio button together with its description in a
-        // container row keeps the toggle aligned with its own description,
-        // while the RadioGroup still guarantees mutual exclusion.
-        group.addView(LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            addView(fiveRadio)
-            addView(fiveSection)
-        })
-        group.addView(LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            addView(fourteenRadio)
-            addView(fourteenSection)
-        })
+        // RadioGroup only enforces mutual exclusion on its direct children,
+        // so the radio buttons must be added directly (not wrapped in a
+        // container row); each description follows its own button.
+        group.addView(fiveRadio)
+        group.addView(fiveSection)
+        group.addView(fourteenRadio)
+        group.addView(fourteenSection)
 
         val cadenceLabel = TextView(this).apply {
             text = getString(R.string.cadence_label)
